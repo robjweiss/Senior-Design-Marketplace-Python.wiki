@@ -1,0 +1,15 @@
+# Installing dependencies:
+
+1. You will need a MySQL Installation
+
+2. Once installed you'll need to create a database and a user who can access that database according to the connector URL in `config.py`
+
+3. It is recommended to configure a virtual environment for the dependencies using Python 3's built in [venv module](https://docs.python.org/3/library/venv.html).
+
+4. You can install all of the requirements needed for the project using `pip install -r requirements.txt`
+
+5. Set the Flask environment variable to development using `export FLASK_ENV=development`
+
+6. Set the Flask app variable to `run.py` using `export FLASK_APP=run.py`
+
+7. Run the server with `flask run`
