@@ -1,4 +1,4 @@
-# Installing dependencies:
+## Installing dependencies:
 
 1. You will need a MySQL Installation
 
@@ -8,8 +8,11 @@
 
 4. You can install all of the requirements needed for the project using `pip install -r requirements.txt`
 
-5. Set the Flask environment variable to development using `export FLASK_ENV=development`
 
-6. Set the Flask app variable to `run.py` using `export FLASK_APP=run.py`
 
-7. Run the server with `flask run`
+## Running the server
+1. Set the Flask environment variable to development using `export FLASK_ENV=development`
+
+2. Set the Flask app variable to `run.py` using `export FLASK_APP=run.py`
+
+3. Run the server with `flask run`
