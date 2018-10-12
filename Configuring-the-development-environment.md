@@ -8,7 +8,8 @@
 
 4. You can install all of the requirements needed for the project using `pip install -r requirements.txt`
 
-
+### Windows
+1. Install package from this website (https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient)
 
 ## Running the server
 1. Set the Flask environment variable to development using `export FLASK_ENV=development`
