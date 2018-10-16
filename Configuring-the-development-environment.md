@@ -3,6 +3,9 @@
 1. You will need a MySQL Installation
 
 2. Once installed you'll need to create a database and a user who can access that database according to the connector URL in `config.py`
+* CREATE DATABASE marketplace
+* CREATE USER 'marketplace'@'localhost' IDENTIFIED BY 'seniordesign';
+* GRANT ALL PRIVILEGES ON *.* TO 'marketplace'@'localhost';
 
 3. It is recommended to configure a virtual environment for the dependencies using Python 3's built in [venv module](https://docs.python.org/3/library/venv.html).
 
