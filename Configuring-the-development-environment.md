@@ -3,7 +3,7 @@
 1. You will need a MySQL Installation
 
 2. Once installed you'll need to create a database and a user who can access that database according to the connector URL in `config.py`
-* CREATE DATABASE marketplace
+* CREATE DATABASE marketplace;
 * CREATE USER 'marketplace'@'localhost' IDENTIFIED BY 'seniordesign';
 * GRANT ALL PRIVILEGES ON *.* TO 'marketplace'@'localhost';
 
