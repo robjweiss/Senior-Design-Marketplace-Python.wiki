@@ -6,6 +6,10 @@
 * CREATE DATABASE marketplace;
 * CREATE USER 'marketplace'@'localhost' IDENTIFIED BY 'seniordesign';
 * GRANT ALL PRIVILEGES ON \*.\* TO 'marketplace'@'localhost';
+* ALTER USER 'marketplace'@'localhost' IDENTIFIED WITH mysql_native_password BY 'seniordesign';
+
+2a. Go into %ProgramData% -> C:\ProgramData\MySQL\MySQL Server 8.0 and update the my.ini setting
+default_authentication_plugin=mysql_native_password
 
 3. It is recommended to configure a virtual environment for the dependencies using Python 3's built in [venv module](https://docs.python.org/3/library/venv.html).
 
